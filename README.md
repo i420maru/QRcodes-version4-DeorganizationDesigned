@@ -1,0 +1,2 @@
+# QRcodes-version4-DeorganizationDesigned
+QRコードを生成するプログラム。バージョン４のQRコードしか生成できないが、埋め草コードの位置を自由に決めることができる。
